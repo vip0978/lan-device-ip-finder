@@ -1,0 +1,4 @@
+# 运行时零第三方 Python 依赖（仅使用 Python 3.10 标准库 + Windows 系统 DLL / 可选 Npcap）
+# 以下仅用于单元测试与独立 .exe 打包：
+pytest>=8.0.0
+pyinstaller>=6.0.0
